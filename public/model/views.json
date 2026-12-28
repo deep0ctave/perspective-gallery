@@ -1,19 +1,20 @@
 {
-  "viewCount": 16,
-  "angleStep": 0.39269908169872414,
+  "viewCount": 50,
   "views": [
     {
       "slug": "starry-night",
       "angle": 0.0,
-      "distance": 1637.9511592230092,
-      "height": 1022,
-      "focal": 1637.9511592230092,
+      "pitch": 0.0,
+      "distance": 1632.9715245527093,
+      "height": 1014,
+      "focal": 1632.9715245527093,
       "width": 1280,
       "image": "artworks/collection/starry-night.jpg"
     },
     {
       "slug": "mona-lisa",
       "angle": 0.39269908169872414,
+      "pitch": 0.0,
       "distance": 2297.5778550464834,
       "height": 1908,
       "focal": 2297.5778550464834,
@@ -21,17 +22,9 @@
       "image": "artworks/collection/mona-lisa.jpg"
     },
     {
-      "slug": "great-wave",
-      "angle": 0.7853981633974483,
-      "distance": 1542.0765220960989,
-      "height": 860,
-      "focal": 1542.0765220960989,
-      "width": 1280,
-      "image": "artworks/collection/great-wave.jpg"
-    },
-    {
       "slug": "girl-with-pearl-earring",
-      "angle": 1.1780972450961724,
+      "angle": 0.7853981633974483,
+      "pitch": 0.0,
       "distance": 1984.10080389077,
       "height": 1516,
       "focal": 1984.10080389077,
@@ -40,7 +33,8 @@
     },
     {
       "slug": "birth-of-venus",
-      "angle": 1.5707963267948966,
+      "angle": 1.1780972450961724,
+      "pitch": 0.0,
       "distance": 1511.5607827672693,
       "height": 804,
       "focal": 1511.5607827672693,
@@ -49,7 +43,8 @@
     },
     {
       "slug": "american-gothic",
-      "angle": 1.9634954084936207,
+      "angle": 1.5707963267948966,
+      "pitch": 0.0,
       "distance": 2007.8866999908137,
       "height": 1547,
       "focal": 2007.8866999908137,
@@ -58,7 +53,8 @@
     },
     {
       "slug": "la-grande-jatte",
-      "angle": 2.356194490192345,
+      "angle": 1.9634954084936207,
+      "pitch": 0.0,
       "distance": 1537.6293441528749,
       "height": 852,
       "focal": 1537.6293441528749,
@@ -67,7 +63,8 @@
     },
     {
       "slug": "the-scream",
-      "angle": 2.748893571891069,
+      "angle": 2.356194490192345,
+      "pitch": 0.0,
       "distance": 2040.4217701249906,
       "height": 1589,
       "focal": 2040.4217701249906,
@@ -76,7 +73,8 @@
     },
     {
       "slug": "las-meninas",
-      "angle": 3.141592653589793,
+      "angle": 2.748893571891069,
+      "pitch": 0.0,
       "distance": 1951.44279957164,
       "height": 1473,
       "focal": 1951.44279957164,
@@ -85,7 +83,8 @@
     },
     {
       "slug": "night-watch",
-      "angle": 3.5342917352885173,
+      "angle": 3.141592653589793,
+      "pitch": 0.0,
       "distance": 1649.8730254174106,
       "height": 1041,
       "focal": 1649.8730254174106,
@@ -94,16 +93,18 @@
     },
     {
       "slug": "water-lilies",
-      "angle": 3.9269908169872414,
-      "distance": 1474.0288328251927,
-      "height": 731,
-      "focal": 1474.0288328251927,
+      "angle": 3.5342917352885173,
+      "pitch": 0.0,
+      "distance": 1776.5764830144522,
+      "height": 1232,
+      "focal": 1776.5764830144522,
       "width": 1280,
       "image": "artworks/collection/water-lilies.jpg"
     },
     {
       "slug": "the-milkmaid",
-      "angle": 4.319689898685965,
+      "angle": 3.9269908169872414,
+      "pitch": 0.0,
       "distance": 1925.160772507065,
       "height": 1438,
       "focal": 1925.160772507065,
@@ -112,7 +113,8 @@
     },
     {
       "slug": "impression-sunrise",
-      "angle": 4.71238898038469,
+      "angle": 4.319689898685965,
+      "pitch": 0.0,
       "distance": 1620.0151233861984,
       "height": 993,
       "focal": 1620.0151233861984,
@@ -121,7 +123,8 @@
     },
     {
       "slug": "liberty-leading-the-people",
-      "angle": 5.105088062083414,
+      "angle": 4.71238898038469,
+      "pitch": 0.0,
       "distance": 1639.1998047828092,
       "height": 1024,
       "focal": 1639.1998047828092,
@@ -130,7 +133,8 @@
     },
     {
       "slug": "the-hay-wain",
-      "angle": 5.497787143782138,
+      "angle": 5.105088062083414,
+      "pitch": 0.0,
       "distance": 1559.0060936378663,
       "height": 890,
       "focal": 1559.0060936378663,
@@ -138,13 +142,364 @@
       "image": "artworks/collection/the-hay-wain.jpg"
     },
     {
-      "slug": "school-of-athens",
+      "slug": "the-kiss",
+      "angle": 5.497787143782138,
+      "pitch": 0.0,
+      "distance": 1813.0239932223733,
+      "height": 1284,
+      "focal": 1813.0239932223733,
+      "width": 1280,
+      "image": "artworks/collection/the-kiss.jpg"
+    },
+    {
+      "slug": "the-night-cafe",
       "angle": 5.890486225480862,
+      "pitch": 0.0,
+      "distance": 1630.4907236779975,
+      "height": 1010,
+      "focal": 1630.4907236779975,
+      "width": 1280,
+      "image": "artworks/collection/the-night-cafe.jpg"
+    },
+    {
+      "slug": "cafe-terrace-at-night",
+      "angle": 0.3141592653589793,
+      "pitch": 0.5235987755982988,
+      "distance": 2045.8778067128055,
+      "height": 1596,
+      "focal": 2045.8778067128055,
+      "width": 1280,
+      "image": "artworks/collection/cafe-terrace-at-night.jpg"
+    },
+    {
+      "slug": "sunflowers",
+      "angle": 0.9424777960769379,
+      "pitch": 0.5235987755982988,
+      "distance": 2060.73409250199,
+      "height": 1615,
+      "focal": 2060.73409250199,
+      "width": 1280,
+      "image": "artworks/collection/sunflowers.jpg"
+    },
+    {
+      "slug": "the-bedroom",
+      "angle": 1.5707963267948966,
+      "pitch": 0.5235987755982988,
+      "distance": 1634.214184248809,
+      "height": 1016,
+      "focal": 1634.214184248809,
+      "width": 1280,
+      "image": "artworks/collection/the-bedroom.jpg"
+    },
+    {
+      "slug": "irises",
+      "angle": 2.199114857512855,
+      "pitch": 0.5235987755982988,
+      "distance": 1610.8643642467232,
+      "height": 978,
+      "focal": 1610.8643642467232,
+      "width": 1280,
+      "image": "artworks/collection/irises.jpg"
+    },
+    {
+      "slug": "wheatfield-with-crows",
+      "angle": 2.827433388230814,
+      "pitch": 0.5235987755982988,
+      "distance": 1419.2142192072345,
+      "height": 613,
+      "focal": 1419.2142192072345,
+      "width": 1280,
+      "image": "artworks/collection/wheatfield-with-crows.jpg"
+    },
+    {
+      "slug": "self-portrait-with-bandaged-ear",
+      "angle": 3.455751918948772,
+      "pitch": 0.5235987755982988,
+      "distance": 2014.8290250043551,
+      "height": 1556,
+      "focal": 2014.8290250043551,
+      "width": 1280,
+      "image": "artworks/collection/self-portrait-with-bandaged-ear.jpg"
+    },
+    {
+      "slug": "the-fighting-temeraire",
+      "angle": 4.084070449666731,
+      "pitch": 0.5235987755982988,
+      "distance": 1594.6162547773054,
+      "height": 951,
+      "focal": 1594.6162547773054,
+      "width": 1280,
+      "image": "artworks/collection/the-fighting-temeraire.jpg"
+    },
+    {
+      "slug": "the-garden-of-earthly-delights",
+      "angle": 4.71238898038469,
+      "pitch": 0.5235987755982988,
+      "distance": 1473.0380171604534,
+      "height": 729,
+      "focal": 1473.0380171604534,
+      "width": 1280,
+      "image": "artworks/collection/the-garden-of-earthly-delights.jpg"
+    },
+    {
+      "slug": "the-arnolfini-portrait",
+      "angle": 5.340707511102648,
+      "pitch": 0.5235987755982988,
+      "distance": 2168.963116330013,
+      "height": 1751,
+      "focal": 2168.963116330013,
+      "width": 1280,
+      "image": "artworks/collection/the-arnolfini-portrait.jpg"
+    },
+    {
+      "slug": "the-ambassadors",
+      "angle": 5.969026041820607,
+      "pitch": 0.5235987755982988,
+      "distance": 1796.8085596412323,
+      "height": 1261,
+      "focal": 1796.8085596412323,
+      "width": 1280,
+      "image": "artworks/collection/the-ambassadors.jpg"
+    },
+    {
+      "slug": "a-bar-at-the-folies-bergere",
+      "angle": 0.0,
+      "pitch": -0.5235987755982988,
+      "distance": 1588.0806024884253,
+      "height": 940,
+      "focal": 1588.0806024884253,
+      "width": 1280,
+      "image": "artworks/collection/a-bar-at-the-folies-bergere.jpg"
+    },
+    {
+      "slug": "olympia",
+      "angle": 0.6283185307179586,
+      "pitch": -0.5235987755982988,
+      "distance": 1545.4306843077757,
+      "height": 866,
+      "focal": 1545.4306843077757,
+      "width": 1280,
+      "image": "artworks/collection/olympia.jpg"
+    },
+    {
+      "slug": "the-luncheon-on-the-grass",
+      "angle": 1.2566370614359172,
+      "pitch": -0.5235987755982988,
+      "distance": 1620.6282732323289,
+      "height": 994,
+      "focal": 1620.6282732323289,
+      "width": 1280,
+      "image": "artworks/collection/the-luncheon-on-the-grass.jpg"
+    },
+    {
+      "slug": "the-swing",
+      "angle": 1.8849555921538759,
+      "pitch": -0.5235987755982988,
+      "distance": 2090.6479856733413,
+      "height": 1653,
+      "focal": 2090.6479856733413,
+      "width": 1280,
+      "image": "artworks/collection/the-swing.jpg"
+    },
+    {
+      "slug": "wanderer-above-the-sea-of-fog",
+      "angle": 2.5132741228718345,
+      "pitch": -0.5235987755982988,
+      "distance": 2081.96157505368,
+      "height": 1642,
+      "focal": 2081.96157505368,
+      "width": 1280,
+      "image": "artworks/collection/wanderer-above-the-sea-of-fog.jpg"
+    },
+    {
+      "slug": "the-third-of-may-1808",
+      "angle": 3.141592653589793,
+      "pitch": -0.5235987755982988,
+      "distance": 1617.5663819454212,
+      "height": 989,
+      "focal": 1617.5663819454212,
+      "width": 1280,
+      "image": "artworks/collection/the-third-of-may-1808.jpg"
+    },
+    {
+      "slug": "the-death-of-marat",
+      "angle": 3.7699111843077517,
+      "pitch": -0.5235987755982988,
+      "distance": 2085.9072366718515,
+      "height": 1647,
+      "focal": 2085.9072366718515,
+      "width": 1280,
+      "image": "artworks/collection/the-death-of-marat.jpg"
+    },
+    {
+      "slug": "the-raft-of-the-medusa",
+      "angle": 4.39822971502571,
+      "pitch": -0.5235987755982988,
+      "distance": 1549.9277402511382,
+      "height": 874,
+      "focal": 1549.9277402511382,
+      "width": 1280,
+      "image": "artworks/collection/the-raft-of-the-medusa.jpg"
+    },
+    {
+      "slug": "oath-of-the-horatii",
+      "angle": 5.026548245743669,
+      "pitch": -0.5235987755982988,
       "distance": 1620.0151233861984,
       "height": 993,
       "focal": 1620.0151233861984,
       "width": 1280,
-      "image": "artworks/collection/school-of-athens.jpg"
+      "image": "artworks/collection/oath-of-the-horatii.jpg"
+    },
+    {
+      "slug": "the-gleaners",
+      "angle": 5.654866776461628,
+      "pitch": -0.5235987755982988,
+      "distance": 1598.8008006002499,
+      "height": 958,
+      "focal": 1598.8008006002499,
+      "width": 1280,
+      "image": "artworks/collection/the-gleaners.jpg"
+    },
+    {
+      "slug": "a-burial-at-ornans",
+      "angle": 0.0,
+      "pitch": 1.0471975511965976,
+      "distance": 1409.0141943926612,
+      "height": 589,
+      "focal": 1409.0141943926612,
+      "width": 1280,
+      "image": "artworks/collection/a-burial-at-ornans.jpg"
+    },
+    {
+      "slug": "arrangement-in-grey-and-black-no-1",
+      "angle": 1.0471975511965976,
+      "pitch": 1.0471975511965976,
+      "distance": 1713.3945838597717,
+      "height": 1139,
+      "focal": 1713.3945838597717,
+      "width": 1280,
+      "image": "artworks/collection/arrangement-in-grey-and-black-no-1.jpg"
+    },
+    {
+      "slug": "the-tower-of-babel",
+      "angle": 2.0943951023931953,
+      "pitch": 1.0471975511965976,
+      "distance": 1586.3067168741359,
+      "height": 937,
+      "focal": 1586.3067168741359,
+      "width": 1280,
+      "image": "artworks/collection/the-tower-of-babel.jpg"
+    },
+    {
+      "slug": "the-hunters-in-the-snow",
+      "angle": 3.141592653589793,
+      "pitch": 1.0471975511965976,
+      "distance": 1571.0891126858464,
+      "height": 911,
+      "focal": 1571.0891126858464,
+      "width": 1280,
+      "image": "artworks/collection/the-hunters-in-the-snow.jpg"
+    },
+    {
+      "slug": "the-peasant-wedding",
+      "angle": 4.1887902047863905,
+      "pitch": 1.0471975511965976,
+      "distance": 1556.1571257427702,
+      "height": 885,
+      "focal": 1556.1571257427702,
+      "width": 1280,
+      "image": "artworks/collection/the-peasant-wedding.jpg"
+    },
+    {
+      "slug": "the-harvesters",
+      "angle": 5.235987755982989,
+      "pitch": 1.0471975511965976,
+      "distance": 1583.3584559410417,
+      "height": 932,
+      "focal": 1583.3584559410417,
+      "width": 1280,
+      "image": "artworks/collection/the-harvesters.jpg"
+    },
+    {
+      "slug": "the-lady-of-shalott",
+      "angle": 0.5235987755982988,
+      "pitch": -1.0471975511965976,
+      "distance": 1613.2960050778036,
+      "height": 982,
+      "focal": 1613.2960050778036,
+      "width": 1280,
+      "image": "artworks/collection/the-lady-of-shalott.jpg"
+    },
+    {
+      "slug": "the-card-players",
+      "angle": 1.5707963267948966,
+      "pitch": -1.0471975511965976,
+      "distance": 1655.5663683464943,
+      "height": 1050,
+      "focal": 1655.5663683464943,
+      "width": 1280,
+      "image": "artworks/collection/the-card-players.jpg"
+    },
+    {
+      "slug": "bathers-at-asnieres",
+      "angle": 2.6179938779914944,
+      "pitch": -1.0471975511965976,
+      "distance": 1536.522046701576,
+      "height": 850,
+      "focal": 1536.522046701576,
+      "width": 1280,
+      "image": "artworks/collection/bathers-at-asnieres.jpg"
+    },
+    {
+      "slug": "a-philosopher-lecturing-on-the-orrery",
+      "angle": 3.665191429188092,
+      "pitch": -1.0471975511965976,
+      "distance": 1563.5869019661172,
+      "height": 898,
+      "focal": 1563.5869019661172,
+      "width": 1280,
+      "image": "artworks/collection/a-philosopher-lecturing-on-the-orrery.jpg"
+    },
+    {
+      "slug": "the-sleeping-gypsy",
+      "angle": 4.71238898038469,
+      "pitch": -1.0471975511965976,
+      "distance": 1519.0536527720144,
+      "height": 818,
+      "focal": 1519.0536527720144,
+      "width": 1280,
+      "image": "artworks/collection/the-sleeping-gypsy.jpg"
+    },
+    {
+      "slug": "the-ninth-wave",
+      "angle": 5.759586531581287,
+      "pitch": -1.0471975511965976,
+      "distance": 1542.0765220960989,
+      "height": 860,
+      "focal": 1542.0765220960989,
+      "width": 1280,
+      "image": "artworks/collection/the-ninth-wave.jpg"
+    },
+    {
+      "slug": "the-death-of-socrates",
+      "angle": 0.0,
+      "pitch": 1.5507963267948965,
+      "distance": 1531.5616213525332,
+      "height": 841,
+      "focal": 1531.5616213525332,
+      "width": 1280,
+      "image": "artworks/collection/the-death-of-socrates.jpg"
+    },
+    {
+      "slug": "dance-at-le-moulin-de-la-galette",
+      "angle": 0.0,
+      "pitch": -1.5507963267948965,
+      "distance": 1594.6162547773054,
+      "height": 951,
+      "focal": 1594.6162547773054,
+      "width": 1280,
+      "image": "artworks/collection/dance-at-le-moulin-de-la-galette.jpg"
     }
   ]
 }

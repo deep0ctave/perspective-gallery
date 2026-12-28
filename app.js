@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { SparkRenderer, SplatMesh } from '@sparkjsdev/spark';
+import { openModelStream } from './model-stream.js';
 
 const $ = (id) => document.getElementById(id);
 const canvas = $('art-canvas');
@@ -21,6 +22,8 @@ let focal = 1600;
 let targetFocal = focal;
 let imageHeight = 1200;
 let targetHeight = imageHeight;
+let imageWidth = 1280;
+let targetWidth = imageWidth;
 let activeIndex = -2;
 let autoRotate = false;
 
@@ -28,9 +31,14 @@ function angularDifference(a, b) {
   return Math.atan2(Math.sin(a - b), Math.cos(a - b));
 }
 
-function nearestIndex(value) {
+function directionSimilarity(yaw, elevation, art) {
+  return Math.sin(elevation) * Math.sin(art.pitch) +
+    Math.cos(elevation) * Math.cos(art.pitch) * Math.cos(angularDifference(yaw, art.angle));
+}
+
+function nearestIndex(yaw, elevation) {
   return artworks.reduce((nearest, art, index) =>
-    Math.abs(angularDifference(value, art.angle)) < Math.abs(angularDifference(value, artworks[nearest].angle)) ? index : nearest, 0);
+    directionSimilarity(yaw, elevation, art) > directionSimilarity(yaw, elevation, artworks[nearest]) ? index : nearest, 0);
 }
 
 async function loadArtworks() {
@@ -49,7 +57,9 @@ async function loadArtworks() {
 
   return catalog.map((artwork, index) => {
     const view = manifest.views[index];
-    if (view.slug !== artwork.slug) throw new Error(`Splat camera ${index + 1} does not match its artwork.`);
+    if (view.slug !== artwork.slug || !Number.isFinite(view.angle) || !Number.isFinite(view.pitch)) {
+      throw new Error(`Splat camera ${index + 1} does not match its artwork.`);
+    }
     return { ...artwork, ...view };
   });
 }
@@ -60,7 +70,6 @@ function setActive(index) {
   const art = artworks[index];
   const number = art ? String(index + 1).padStart(2, '0') : '—';
   const total = String(artworks.length).padStart(2, '0');
-  $('figure-number').textContent = number;
   $('detail-number').textContent = `${number} / ${total}`;
   $('work-tag').textContent = art ? `${art.period} · ${art.year}` : 'EXPLORING THE SPLAT';
   $('art-title').textContent = art ? art.title : 'Between perspectives';
@@ -68,7 +77,6 @@ function setActive(index) {
   $('art-description').textContent = art ? art.description : 'You’re looking between the original painting viewpoints. Rotate the cloud or select a work to discover an image.';
   $('art-source').hidden = !art?.source;
   if (art?.source) $('art-source').href = art.source;
-  $('view-label').textContent = art ? `${number} / ${total} · ${art.artist.toUpperCase()}` : 'BETWEEN VIEWS';
   document.querySelectorAll('.art-card').forEach((button, i) => {
     button.classList.toggle('active', i === index);
     button.setAttribute('aria-pressed', String(i === index));
@@ -87,12 +95,13 @@ function chooseCamera(index) {
   targetDistance = art.distance;
   targetFocal = art.focal;
   targetHeight = art.height;
+  targetWidth = art.width;
 }
 
 function goTo(index) {
   stopOrbit();
   targetAngle = angle + angularDifference(artworks[index].angle, angle);
-  targetPitch = 0;
+  targetPitch = artworks[index].pitch;
   targetZoom = 1;
   chooseCamera(index);
   if (reducedMotion) {
@@ -102,6 +111,7 @@ function goTo(index) {
     distance = targetDistance;
     focal = targetFocal;
     imageHeight = targetHeight;
+    imageWidth = targetWidth;
   }
 }
 
@@ -142,7 +152,7 @@ function createCards() {
     button.append(imageContainer, info);
     button.addEventListener('click', () => {
       goTo(index);
-      button.scrollIntoView({ behavior: reducedMotion ? 'instant' : 'smooth', block: 'nearest', inline: 'center' });
+      document.querySelector('.collection').open = false;
     });
     list.append(button);
   });
@@ -154,8 +164,8 @@ function pointerDistance() {
 }
 
 function bindControls() {
-  $('previous').addEventListener('click', () => goTo((nearestIndex(targetAngle) + artworks.length - 1) % artworks.length));
-  $('next').addEventListener('click', () => goTo((nearestIndex(targetAngle) + 1) % artworks.length));
+  $('previous').addEventListener('click', () => goTo((nearestIndex(targetAngle, targetPitch) + artworks.length - 1) % artworks.length));
+  $('next').addEventListener('click', () => goTo((nearestIndex(targetAngle, targetPitch) + 1) % artworks.length));
   $('zoom-in').addEventListener('click', () => changeZoom(0.8));
   $('zoom-out').addEventListener('click', () => changeZoom(1.25));
   $('reset').addEventListener('click', () => goTo(0));
@@ -204,7 +214,7 @@ function bindControls() {
     } else {
       targetAngle -= (event.clientX - previous.x) * 0.006;
       targetPitch = THREE.MathUtils.clamp(targetPitch + (event.clientY - previous.y) * 0.006, -maxPitch, maxPitch);
-      chooseCamera(nearestIndex(targetAngle));
+      chooseCamera(nearestIndex(targetAngle, targetPitch));
     }
   });
   const endDrag = (event) => {
@@ -227,7 +237,7 @@ function bindControls() {
       if (event.key === 'ArrowRight') targetAngle += 0.1;
       if (event.key === 'ArrowUp') targetPitch = THREE.MathUtils.clamp(targetPitch + 0.1, -maxPitch, maxPitch);
       if (event.key === 'ArrowDown') targetPitch = THREE.MathUtils.clamp(targetPitch - 0.1, -maxPitch, maxPitch);
-      chooseCamera(nearestIndex(targetAngle));
+      chooseCamera(nearestIndex(targetAngle, targetPitch));
     } else {
       if (event.key === 'ArrowLeft') { event.preventDefault(); $('previous').click(); }
       if (event.key === 'ArrowRight') { event.preventDefault(); $('next').click(); }
@@ -244,6 +254,7 @@ async function start() {
     distance = targetDistance = artworks[0].distance;
     focal = targetFocal = artworks[0].focal;
     imageHeight = targetHeight = artworks[0].height;
+    imageWidth = targetWidth = artworks[0].width;
     createCards();
     setActive(0);
     bindControls();
@@ -254,8 +265,15 @@ async function start() {
     const camera = new THREE.PerspectiveCamera(42, 1, 1, 10000);
     camera.up.set(0, -1, 0);
     scene.add(new SparkRenderer({ renderer }));
+    const model = await openModelStream([
+      'model/fifty-paintings.ply.part-1',
+      'model/fifty-paintings.ply.part-2',
+      'model/fifty-paintings.ply.part-3'
+    ]);
     const splats = new SplatMesh({
-      url: 'model/sixteen-paintings.ply',
+      stream: model.stream,
+      streamLength: model.length,
+      fileType: 'ply',
       extSplats: true,
       onProgress: (event) => {
         if (event.lengthComputable) {
@@ -273,7 +291,7 @@ async function start() {
       lastFrame = time;
       if (autoRotate) {
         targetAngle += elapsed * 0.18;
-        chooseCamera(nearestIndex(targetAngle));
+        chooseCamera(nearestIndex(targetAngle, targetPitch));
       }
       const smoothing = reducedMotion ? 1 : 1 - Math.exp(-elapsed * 5);
       angle += (targetAngle - angle) * smoothing;
@@ -282,15 +300,17 @@ async function start() {
       distance += (targetDistance - distance) * smoothing;
       focal += (targetFocal - focal) * smoothing;
       imageHeight += (targetHeight - imageHeight) * smoothing;
-      const index = nearestIndex(angle);
-      setActive(Math.abs(angularDifference(angle, artworks[index].angle)) < 0.18 && Math.abs(pitch) < 0.18 ? index : -1);
+      imageWidth += (targetWidth - imageWidth) * smoothing;
+      const index = nearestIndex(angle, pitch);
+      setActive(directionSimilarity(angle, pitch, artworks[index]) > Math.cos(0.18) ? index : -1);
       const width = Math.max(1, canvas.clientWidth);
       const height = Math.max(1, canvas.clientHeight);
       if (canvas.width !== Math.round(width * renderer.getPixelRatio()) || canvas.height !== Math.round(height * renderer.getPixelRatio())) {
         renderer.setSize(width, height, false);
       }
       camera.aspect = width / height;
-      camera.fov = THREE.MathUtils.radToDeg(2 * Math.atan(imageHeight / (2 * focal)));
+      const fittedHeight = Math.max(imageHeight, imageWidth / camera.aspect);
+      camera.fov = THREE.MathUtils.radToDeg(2 * Math.atan(fittedHeight / (2 * focal)));
       camera.updateProjectionMatrix();
       const radius = distance * zoom;
       camera.position.set(
