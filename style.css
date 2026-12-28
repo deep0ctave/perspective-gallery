@@ -110,6 +110,9 @@ body.immersive .art-card-title{font-size:14px}
 body.immersive .art-card-title span:first-child{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2}
 body.immersive .art-card-artist{overflow:hidden;font-size:7px;text-overflow:ellipsis;white-space:nowrap}
 body.immersive .page:fullscreen{width:100vw;height:100vh;height:100dvh}
+@media(max-height:700px) and (min-width:641px){
+  body.immersive .details{top:31%;max-height:30vh}
+}
 @media(max-width:850px){
   body.immersive .topbar{padding:0 22px}
   body.immersive .details{right:22px;width:min(280px,34vw);padding:18px}
