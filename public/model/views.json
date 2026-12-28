@@ -1,0 +1,150 @@
+{
+  "viewCount": 16,
+  "angleStep": 0.39269908169872414,
+  "views": [
+    {
+      "slug": "starry-night",
+      "angle": 0.0,
+      "distance": 1637.9511592230092,
+      "height": 1022,
+      "focal": 1637.9511592230092,
+      "width": 1280,
+      "image": "artworks/collection/starry-night.jpg"
+    },
+    {
+      "slug": "mona-lisa",
+      "angle": 0.39269908169872414,
+      "distance": 2297.5778550464834,
+      "height": 1908,
+      "focal": 2297.5778550464834,
+      "width": 1280,
+      "image": "artworks/collection/mona-lisa.jpg"
+    },
+    {
+      "slug": "great-wave",
+      "angle": 0.7853981633974483,
+      "distance": 1542.0765220960989,
+      "height": 860,
+      "focal": 1542.0765220960989,
+      "width": 1280,
+      "image": "artworks/collection/great-wave.jpg"
+    },
+    {
+      "slug": "girl-with-pearl-earring",
+      "angle": 1.1780972450961724,
+      "distance": 1984.10080389077,
+      "height": 1516,
+      "focal": 1984.10080389077,
+      "width": 1280,
+      "image": "artworks/collection/girl-with-pearl-earring.jpg"
+    },
+    {
+      "slug": "birth-of-venus",
+      "angle": 1.5707963267948966,
+      "distance": 1511.5607827672693,
+      "height": 804,
+      "focal": 1511.5607827672693,
+      "width": 1280,
+      "image": "artworks/collection/birth-of-venus.jpg"
+    },
+    {
+      "slug": "american-gothic",
+      "angle": 1.9634954084936207,
+      "distance": 2007.8866999908137,
+      "height": 1547,
+      "focal": 2007.8866999908137,
+      "width": 1280,
+      "image": "artworks/collection/american-gothic.jpg"
+    },
+    {
+      "slug": "la-grande-jatte",
+      "angle": 2.356194490192345,
+      "distance": 1537.6293441528749,
+      "height": 852,
+      "focal": 1537.6293441528749,
+      "width": 1280,
+      "image": "artworks/collection/la-grande-jatte.jpg"
+    },
+    {
+      "slug": "the-scream",
+      "angle": 2.748893571891069,
+      "distance": 2040.4217701249906,
+      "height": 1589,
+      "focal": 2040.4217701249906,
+      "width": 1280,
+      "image": "artworks/collection/the-scream.jpg"
+    },
+    {
+      "slug": "las-meninas",
+      "angle": 3.141592653589793,
+      "distance": 1951.44279957164,
+      "height": 1473,
+      "focal": 1951.44279957164,
+      "width": 1280,
+      "image": "artworks/collection/las-meninas.jpg"
+    },
+    {
+      "slug": "night-watch",
+      "angle": 3.5342917352885173,
+      "distance": 1649.8730254174106,
+      "height": 1041,
+      "focal": 1649.8730254174106,
+      "width": 1280,
+      "image": "artworks/collection/night-watch.jpg"
+    },
+    {
+      "slug": "water-lilies",
+      "angle": 3.9269908169872414,
+      "distance": 1474.0288328251927,
+      "height": 731,
+      "focal": 1474.0288328251927,
+      "width": 1280,
+      "image": "artworks/collection/water-lilies.jpg"
+    },
+    {
+      "slug": "the-milkmaid",
+      "angle": 4.319689898685965,
+      "distance": 1925.160772507065,
+      "height": 1438,
+      "focal": 1925.160772507065,
+      "width": 1280,
+      "image": "artworks/collection/the-milkmaid.png"
+    },
+    {
+      "slug": "impression-sunrise",
+      "angle": 4.71238898038469,
+      "distance": 1620.0151233861984,
+      "height": 993,
+      "focal": 1620.0151233861984,
+      "width": 1280,
+      "image": "artworks/collection/impression-sunrise.jpg"
+    },
+    {
+      "slug": "liberty-leading-the-people",
+      "angle": 5.105088062083414,
+      "distance": 1639.1998047828092,
+      "height": 1024,
+      "focal": 1639.1998047828092,
+      "width": 1280,
+      "image": "artworks/collection/liberty-leading-the-people.jpg"
+    },
+    {
+      "slug": "the-hay-wain",
+      "angle": 5.497787143782138,
+      "distance": 1559.0060936378663,
+      "height": 890,
+      "focal": 1559.0060936378663,
+      "width": 1280,
+      "image": "artworks/collection/the-hay-wain.jpg"
+    },
+    {
+      "slug": "school-of-athens",
+      "angle": 5.890486225480862,
+      "distance": 1620.0151233861984,
+      "height": 993,
+      "focal": 1620.0151233861984,
+      "width": 1280,
+      "image": "artworks/collection/school-of-athens.jpg"
+    }
+  ]
+}

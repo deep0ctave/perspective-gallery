@@ -1,0 +1,10 @@
+numpy==1.26.4
+Pillow==13.0.0
+torch==2.7.1+cu126
+torchvision==0.22.1+cu126
+nvidia-cuda-runtime-cu11==11.8.89
+plyfile
+tqdm
+scipy
+opencv-python
+tensorboard

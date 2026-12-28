@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111312">
+  <meta name="description" content="Explore sixteen famous paintings as they emerge from a newly trained 3D Gaussian splat.">
+  <title>Another Perspective — An experiment in seeing</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body class="immersive">
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Another Perspective, home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>ANOTHER <em>PERSPECTIVE</em></span>
+      </a>
+      <div class="topbar-right"><span class="status-dot"></span> A DIGITAL EXHIBITION <span class="topbar-index">№ 001 — 016</span></div>
+    </header>
+
+    <main id="top">
+      <section class="intro">
+        <div>
+          <div class="eyebrow"><span class="line"></span> AN EXPERIMENT IN SEEING</div>
+          <h1>Art is a matter<br>of <em>perspective.</em></h1>
+          <p>Sixteen artworks. One newly trained Gaussian splat.<br>Orbit the cloud and discover what appears.</p>
+        </div>
+        <div class="intro-note"><span>THE COLLECTION</span><strong>01 — 16</strong><small>LOOK A LITTLE CLOSER <span>↘</span></small></div>
+      </section>
+
+      <section class="exhibit" id="exhibit" aria-label="Interactive artwork exhibit">
+        <div class="exhibit-top">
+          <div><span class="live-dot"></span> THE OBSERVATION ROOM</div>
+          <div class="exhibit-top-right">AN INTERACTIVE STUDY <span>✳</span> 2026</div>
+        </div>
+
+        <div class="gallery">
+          <div class="stage" id="stage" role="group" tabindex="0" aria-label="Artwork viewer. Use arrow keys to orbit and plus or minus to zoom.">
+            <canvas id="art-canvas" aria-label="Interactive three-dimensional Gaussian splat. Drag in any direction to orbit, scroll or pinch to zoom, or use the artwork and zoom buttons."></canvas>
+            <div class="stage-grid" aria-hidden="true"></div>
+            <div class="stage-corner top-left"></div><div class="stage-corner top-right"></div>
+            <div class="stage-corner bottom-left"></div><div class="stage-corner bottom-right"></div>
+            <div class="stage-label top-label"><span>FIG. <b id="figure-number">01</b></span><span>STUDY IN LIGHT &amp; FORM</span></div>
+            <div class="stage-label bottom-label"><span><span class="crosshair">✳</span> <span id="view-label">FRONT VIEW</span></span><span>DRAG TO ORBIT · SCROLL TO ZOOM <span class="drag-icon">↗</span></span></div>
+            <div class="loading" id="loading" role="status">Loading the Gaussian splat<span>...</span></div>
+            <div class="error" id="error" role="alert" hidden></div>
+          </div>
+
+          <aside class="details">
+            <div class="details-top"><span>ON VIEW</span><span id="detail-number">01 / 16</span></div>
+            <div class="details-body" aria-live="polite">
+              <span class="work-tag" id="work-tag">POST-IMPRESSIONISM · 1889</span>
+              <h2 id="art-title">The Starry Night</h2>
+              <p class="artist" id="art-artist">VINCENT VAN GOGH</p>
+              <div class="detail-rule"><span>✳</span></div>
+              <p class="description" id="art-description">A swirling night sky turns a view from Van Gogh's asylum room into a vision of restless energy, painted at Saint-Rémy in June 1889.</p>
+              <a class="source-link" id="art-source" href="https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg" target="_blank" rel="noopener noreferrer">EXPLORE THE ARTWORK <span>↗</span></a>
+            </div>
+            <div class="detail-footer"><span>THE BEAUTY IS<br>IN THE LOOKING.</span><span class="asterisk">✳</span></div>
+          </aside>
+        </div>
+
+        <div class="controls">
+          <div class="controls-left"><span class="controls-label">CHANGE YOUR VIEW</span><div class="arrow-controls"><button id="previous" type="button" aria-label="Previous artwork">←</button><button id="next" type="button" aria-label="Next artwork">→</button></div><div class="arrow-controls"><button id="zoom-in" type="button" aria-label="Zoom in">+</button><button id="zoom-out" type="button" aria-label="Zoom out">−</button></div><button class="text-button" id="reset" type="button">RESET VIEW</button></div>
+          <div class="controls-right"><button class="text-button" id="fullscreen" type="button" aria-pressed="false">⛶ FULLSCREEN</button><button class="orbit-button" id="orbit" type="button" aria-pressed="false"><span id="orbit-icon">▶</span> <span id="orbit-label">AUTO ROTATE</span></button></div>
+        </div>
+        <div id="control-status" class="control-status" role="status" hidden></div>
+      </section>
+
+      <section class="collection" aria-label="Choose an artwork">
+        <div class="collection-heading"><div><div class="eyebrow"><span class="line"></span> SIXTEEN WAYS OF SEEING</div><h2>The collection<span>.</span></h2></div><p>SELECT A WORK TO FIND ITS PERSPECTIVE <span>↘</span></p></div>
+        <div class="artwork-list" id="artwork-list"></div>
+      </section>
+
+      <section class="about">
+        <div class="about-symbol">✳</div>
+        <div><div class="eyebrow">A NOTE ON THE EXPERIENCE</div><h2>A different way<br>to look at art.</h2></div>
+        <p>This new 3D Gaussian splat was trained locally from sixteen public-domain paintings, each at its own angle in a full 360° orbit. Rotate freely to find a work or explore the views between them. Rendered with <a href="https://sparkjs.dev/" target="_blank" rel="noopener noreferrer">Spark ↗</a> and inspired by <a href="https://github.com/ReshotAI/gaussian-painters" target="_blank" rel="noopener noreferrer">Gaussian Painters ↗</a>.</p>
+      </section>
+    </main>
+
+    <footer><span>ANOTHER <em>PERSPECTIVE</em> <span class="footer-star">✳</span></span><span>MADE FOR CURIOUS MINDS&nbsp; · &nbsp;FROM A NEWLY TRAINED MODEL</span><a href="#top">BACK TO TOP ↑</a></footer>
+  </div>
+</body>
+</html>
